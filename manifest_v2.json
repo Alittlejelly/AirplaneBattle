@@ -1,9 +1,9 @@
 {
   "item": {
-    "id": "com.wrist.raiders",
+    "id": "com.jelly.AirplaneBattle",
     "restype": "quick_app",
     "name": "飞机大战",
-    "description": "手环上的飞机大战小游戏？超级好玩！赶紧来下载试试吧！",
+    "description": "方寸之间，自有苍穹。\n将经典街机体验，微缩于腕上。抬起手腕，指尖微操，在方寸屏幕上完成一次优雅的闪避与反击。没有冗余的等待，只有纯粹的专注。\n腕上战机，即刻起飞。",
     "preview": [
       "media/画板 10.png",
       "media/画板 10 副本.png",
@@ -28,37 +28,37 @@
   "downloads": {
     "xmb10p": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb10nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb10": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb11nfc": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb11": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb9": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     },
     "xmb9p": {
       "version": "1.0.0",
-      "file_name": "downloads/com.wrist.raiders.release.1.0.0.rpk",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
       "versionCode": 100
     }
   },
