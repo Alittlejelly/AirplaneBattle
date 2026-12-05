@@ -3,7 +3,7 @@
     "id": "com.jelly.AirplaneBattle",
     "restype": "quick_app",
     "name": "飞机大战",
-    "description": "方寸之间，自有苍穹。\n将经典街机体验，微缩于腕上。抬起手腕，指尖微操，在方寸屏幕上完成一次优雅的闪避与反击。没有冗余的等待，只有纯粹的专注。\n腕上战机，即刻起飞。",
+    "description": "方寸之间，自有苍穹。\n将经典街机体验，微缩于腕上。抬起手腕，指尖微操，在方寸屏幕上完成一次优雅的闪避与反击。没有冗余的等待，只有纯粹的专注。\n腕上战机，即刻起飞。\n游戏支持双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）",
     "preview": [
       "media/画板 10.png",
       "media/画板 10 副本.png",
@@ -27,42 +27,92 @@
   ],
   "downloads": {
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.0",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.0.rpk",
-      "versionCode": 100
+      "version": "1.0.1",
+      "file_name": "downloads/com.jelly.AirplaneBattle.release.1.0.1.rpk",
+      "versionCode": 101,
+      "updatelogs": [
+        {
+          "version": "1.0.1",
+          "content": "1.游戏新增双人联机模式（请下载Astrolink进行联机，Astrolink需要canopus模块支持，canopus目前支持型号请自行查看）\n2.优化游戏体验"
+        }
+      ]
     }
   },
   "ext": {
-    "enableAstroBoxCreatorFeatures": true
+    "enableAstroBoxCreatorFeatures": true,
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "resource",
+          "id": "astrolink"
+        }
+      ]
+    }
   }
 }
